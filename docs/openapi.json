@@ -1,0 +1,27 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MapStitch Queue API",
+    "version": "0.1.0",
+    "description": "Plans drone mapping jobs across worker nodes with validation, memory estimates, GPU constraints, and stage timelines."
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "responses": {
+          "200": { "description": "service is healthy" }
+        }
+      }
+    },
+    "/api/plan": {
+      "post": {
+        "summary": "Plan a map-stitching queue",
+        "responses": {
+          "200": { "description": "all jobs accepted" },
+          "422": { "description": "one or more jobs rejected" }
+        }
+      }
+    }
+  }
+}
+

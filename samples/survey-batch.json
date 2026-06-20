@@ -1,0 +1,76 @@
+{
+  "id": "weekend-industrial-survey",
+  "queueStartsAt": "2026-06-20T10:00:00Z",
+  "rules": {
+    "minForwardOverlapPct": 72,
+    "minSideOverlapPct": 60,
+    "minImages": 4,
+    "reserveMemoryGb": 2,
+    "maxSingleJobHours": 2.5
+  },
+  "workers": [
+    {
+      "id": "cpu-node-1",
+      "cpuCores": 12,
+      "memoryGb": 32,
+      "hasGpu": false,
+      "availableAt": "2026-06-20T10:00:00Z"
+    },
+    {
+      "id": "gpu-node-1",
+      "cpuCores": 16,
+      "memoryGb": 64,
+      "hasGpu": true,
+      "availableAt": "2026-06-20T10:05:00Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "warehouse-roof-ortho",
+      "product": "orthomosaic",
+      "priority": 90,
+      "submittedAt": "2026-06-20T10:00:00Z",
+      "forwardOverlapPct": 78,
+      "sideOverlapPct": 68,
+      "requiresGpu": false,
+      "images": [
+        { "name": "roof-001.jpg", "sizeMb": 18, "megapixels": 24, "geoTag": { "lat": 39.933, "lon": 32.860, "altitudeM": 90 } },
+        { "name": "roof-002.jpg", "sizeMb": 19, "megapixels": 24, "geoTag": { "lat": 39.934, "lon": 32.861, "altitudeM": 90 } },
+        { "name": "roof-003.jpg", "sizeMb": 18, "megapixels": 24, "geoTag": { "lat": 39.935, "lon": 32.862, "altitudeM": 90 } },
+        { "name": "roof-004.jpg", "sizeMb": 20, "megapixels": 24, "geoTag": { "lat": 39.936, "lon": 32.863, "altitudeM": 90 } },
+        { "name": "roof-005.jpg", "sizeMb": 19, "megapixels": 24, "geoTag": { "lat": 39.937, "lon": 32.864, "altitudeM": 90 } }
+      ]
+    },
+    {
+      "id": "substation-pointcloud",
+      "product": "pointcloud",
+      "priority": 80,
+      "submittedAt": "2026-06-20T10:02:00Z",
+      "forwardOverlapPct": 82,
+      "sideOverlapPct": 70,
+      "requiresGpu": true,
+      "images": [
+        { "name": "sub-001.jpg", "sizeMb": 28, "megapixels": 42, "geoTag": { "lat": 39.929, "lon": 32.868, "altitudeM": 80 } },
+        { "name": "sub-002.jpg", "sizeMb": 27, "megapixels": 42, "geoTag": { "lat": 39.930, "lon": 32.869, "altitudeM": 80 } },
+        { "name": "sub-003.jpg", "sizeMb": 29, "megapixels": 42, "geoTag": { "lat": 39.931, "lon": 32.870, "altitudeM": 80 } },
+        { "name": "sub-004.jpg", "sizeMb": 28, "megapixels": 42, "geoTag": { "lat": 39.932, "lon": 32.871, "altitudeM": 80 } }
+      ]
+    },
+    {
+      "id": "bad-overlap-demo",
+      "product": "orthomosaic",
+      "priority": 10,
+      "submittedAt": "2026-06-20T10:03:00Z",
+      "forwardOverlapPct": 58,
+      "sideOverlapPct": 52,
+      "requiresGpu": false,
+      "images": [
+        { "name": "bad-001.jpg", "sizeMb": 12, "megapixels": 20, "geoTag": { "lat": 39.920, "lon": 32.850, "altitudeM": 100 } },
+        { "name": "bad-002.jpg", "sizeMb": 13, "megapixels": 20, "geoTag": { "lat": 39.921, "lon": 32.851, "altitudeM": 100 } },
+        { "name": "bad-003.jpg", "sizeMb": 12, "megapixels": 20, "geoTag": { "lat": 39.922, "lon": 32.852, "altitudeM": 100 } },
+        { "name": "bad-004.jpg", "sizeMb": 14, "megapixels": 20, "geoTag": { "lat": 39.923, "lon": 32.853, "altitudeM": 100 } }
+      ]
+    }
+  ]
+}
+
